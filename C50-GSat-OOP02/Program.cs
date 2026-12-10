@@ -1,4 +1,7 @@
-﻿using System.Reflection;
+﻿using Microsoft.VisualBasic;
+using System.Numerics;
+using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Threading.Channels;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -20,7 +23,16 @@ namespace C50_GSat_OOP02
             #endregion
 
             #region Question 2
-            
+              //a) Which class is the parent class?
+              // Shipment is the parent class (base class)
+              //b) Which class is the child class?
+              // ExpressShipment is the child class (derived class), as it inherits from Shipment using : Shipment.
+              //c) What members are inherited by ExpressShipment?
+              // ExpressShipment inherits the TrackingCode property(along with its get and set accessors) from Shipment, in addition to standard members inherited from System.Object.
+              //     d) Why is inheritance better than duplicating the same code in multiple classes?
+              //Inheritance avoids code duplication by keeping shared properties
+              //and behavior in a single base class, making the code easier to maintain and update in one place.If a rule or property changes later, you only update Shipment instead of hunting down every derived class, while still letting child classes l
+              //ike ExpressShipment add their own specific members such as ExtraFee.
             #endregion
         }
     }
